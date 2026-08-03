@@ -1,0 +1,30 @@
+@use 'mixins/flex-layout' as flex-layout;
+
+:host {
+    @include flex-layout.flex();
+    @include flex-layout.flex-position();
+    background-image: url('/svg/auth-bg.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    .block-content {
+        @include flex-layout.flex(column, 0, 0);
+        padding: 30px;
+        width: 290px;
+        position: relative;
+        border-radius: 20px;
+        img {
+            position: absolute;
+            top: -150px;
+            right: 0;
+            left: 0;
+            margin: auto;
+        }
+    }
+
+    .bg {
+        background: #ffffff2b;
+        color: Black;
+    }
+}

@@ -1,0 +1,21 @@
+@use 'mixins/flex-layout' as flex-layout;
+
+:host {
+    @include flex-layout.flex();
+    gap: 25px;
+    position: relative;
+
+    textarea {
+        height: 300px;
+        max-height: 300px;
+        border: 1px solid #dcdcdc;
+        border-radius: 12px;
+        padding: 16px;
+        background: #fff;
+        resize: none;
+    }
+    textarea:focus {
+        outline: none;
+        box-shadow: none;
+    }
+}

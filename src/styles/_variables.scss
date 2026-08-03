@@ -1,0 +1,77 @@
+// @use 'sass:map';
+// @import 'palette';
+
+// Colors
+// $primary-color: map-get($gus-primary-palette, 500);
+// $accent-color: map-get($gus-accent-palette, 500);
+// $warn-color: map-get($gus-warn-palette, 500);
+
+$blue-dark: #12385d;
+
+$light-blue-color: #e5eff6;
+
+$color-white: #ffffff;
+$color-black: #000000;
+$color-gray: #adadad;
+$color-pewter-blue: #8ca1b6;
+$color-light-blue: #1b456f;
+
+$color-gray-empty: rgb(103, 103, 103);
+
+$color-success: #4bb543;
+$color-warn: orange;
+
+$body-color: #f5f7f9;
+// $field-outline-color: $accent-color;
+$focus-field-outline-color: #b3d2f1;
+$hover-field-outline-color: #747474;
+$selected-option-color: #deecff;
+$placeholder-color: #676767;
+$label-color: #676767;
+$field-background-color: #f4f4f4;
+$drawer-handle-color: #c4c4c6;
+$divider-color: #f4f4f4;
+
+// $border-color-light-gray: map-get($gus-accent-palette, 300);
+
+$color-text-black: #000000;
+
+$disabled-button-color: #8ca1b6;
+
+$background-blue: #12385d;
+$background-light-blue: #1b456f;
+
+// Fonts
+
+// $font-family-demi-bold: 'Geologica-Bold';
+// $font-family-semi-bold: 'Geologica-SemiBold';
+// $font-family-extra-bold: 'Geologica-ExtraBold';
+// $font-family-regular: 'Geologica-Regular';
+// $font-family-medium: 'Geologica-Medium';
+// $font-family-light: 'Geologica-Light';
+
+// Font Sizes
+$font-size-xxxs: 11px;
+$font-size-xxs: 12px;
+$font-size-xs: 13px;
+$font-size-sm: 14px;
+
+$font-size-md: 16px;
+
+$font-size-lg: 20px;
+$font-size-xl: 24px;
+$font-size-xxl: 32px;
+$font-size-xxxl: 36px;
+
+// Breakpoints
+$res: 'res';
+$web: 'web';
+$tablet: 'tablet';
+
+$tablet-bp: 768px;
+$web-bp: 1200px;
+$res-bp: 1520px;
+
+// padding
+$tablet-p: 0 12px;
+$web-p: 0 135px;

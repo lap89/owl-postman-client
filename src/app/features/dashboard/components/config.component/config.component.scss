@@ -1,0 +1,76 @@
+    :host {
+      display: block;
+      width: 100%;
+    }
+
+    .selector {
+      display: grid;
+      gap: 16px;
+    }
+
+    .platforms {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .platform-card {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px;
+      border: 1px solid #d9d9d9;
+      border-radius: 12px;
+      background: #fff;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .platform-card--selected {
+      box-shadow: 0 0 0 1px #1235c685 inset;
+    }
+
+    .platform-icon-wrap {
+      width: 56px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 56px;
+    }
+
+    .platform-icon {
+      display: block;
+      object-fit: contain;
+    }
+
+    .platform-meta {
+      min-width: 0;
+      display: grid;
+      gap: 6px;
+    }
+
+    .platform-title {
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .type-field {
+      width: 280px;
+      max-width: 100%;
+    }
+
+    .result {
+      display: grid;
+      gap: 4px;
+      padding: 12px;
+      border-radius: 12px;
+      background: #f8fafc;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .platforms {
+        grid-template-columns: 1fr;
+      }
+    }

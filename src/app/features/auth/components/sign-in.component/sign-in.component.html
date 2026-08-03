@@ -1,0 +1,13 @@
+<h1 class="lg-title-text">Sign In</h1>
+<form [formGroup]="form">
+    <mat-form-field appearance="fill" [hideRequiredMarker]="true">
+        <span class="prefix" matTextPrefix>📧</span>
+        <input formControlName="email" matInput placeholder="Type here" autocomplete="off">
+    </mat-form-field>
+    <mat-form-field appearance="fill">
+        <span class="prefix" matTextPrefix>🔒</span>
+        <input formControlName="password" matInput type="password" placeholder="Type here" autocomplete="off">
+        <span matSuffix>🫣</span>
+    </mat-form-field>
+</form>
+<button matButton="filled" (click)="onSubmit()">Submit</button>

@@ -1,0 +1,10 @@
+<form class="flex gap25" [formGroup]="form">
+    <app-config (selectionChange)="onSelectionChange($event)" />
+    <mat-checkbox formControlName="isButtons">
+        btn(only telegram)
+    </mat-checkbox>
+    <app-uploader formControlName="mediaFiles" />
+    <app-link-uploader formControlName="links" />
+</form>
+<textarea #area placeholder="Type here..."></textarea>
+<button matButton="filled" (click)="create(area.value)">Create post</button>

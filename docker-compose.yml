@@ -1,0 +1,9 @@
+services:
+  owl-client:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: owl-client
+    ports:
+      - "8080:80"
+    restart: unless-stopped

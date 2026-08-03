@@ -1,0 +1,36 @@
+<mat-toolbar class="flex flex-row jcsb">
+    <div class="flex flex-row flex-nosize aic gap25">
+        <img src="/svg/owl.svg" alt="User icon" width="50" height="50" />
+        <span>Owl-postman</span>
+    </div>
+    <button matIconButton class="example-icon" aria-label="Example icon-button with menu icon"
+        [matMenuTriggerFor]="menu">
+        <mat-icon>menu</mat-icon>
+    </button>
+</mat-toolbar>
+@if(role() && UserRole.Admin === role()) {
+    <mat-toolbar class="flex flex-row gap10">
+        <button 
+            matButton="elevated" 
+            routerLink="/dashboard" 
+            routerLinkActive="active"
+            ariaCurrentWhenActive="page"
+            [routerLinkActiveOptions]="{ exact: true }" 
+        >
+            Dashboard
+        </button> 
+        <button
+            matButton="elevated"     
+            routerLink="/users"
+            routerLinkActive="active"
+            ariaCurrentWhenActive="page"
+            [routerLinkActiveOptions]="{ exact: true }"
+        >
+            Users
+        </button>
+    </mat-toolbar>
+}
+
+<mat-menu #menu="matMenu">
+    <button mat-menu-item (click)="logout.emit()">Logout</button>
+</mat-menu>

@@ -1,0 +1,73 @@
+<div class="uploader" [class.disabled]="disabled()">
+  <input
+    #fileInput
+    type="file"
+    [attr.accept]="resolvedAccept()"
+    [multiple]="multiple()"
+    [disabled]="disabled()"
+    (change)="onFilesSelected($event)"
+    hidden
+  />
+
+  <div class="uploader-header">
+    <button
+      type="button"
+      class="upload-btn"
+      (click)="openFileDialog()"
+      [disabled]="disabled()"
+    >
+      {{ resolvedButtonText() }}
+    </button>
+
+    <div class="meta">
+      <div>Files: {{ files().length }} / {{ maxFiles() }}</div>
+      <div>Max size: {{ maxFileSizeMb() }} MB</div>
+    </div>
+  </div>
+
+  @if (error()) {
+    <p class="error">{{ error() }}</p>
+  }
+
+  @if (previews().length) {
+    <div class="preview-scroll">
+      <div class="preview-row">
+        @for (item of previews(); track item.id; let i = $index) {
+          <div class="preview-card jcsb">
+            <div>
+              <div class="preview-media">
+                @if (item.kind === 'video') {
+                  <video [src]="item.url" [attr.aria-label]="item.file.name" controls preload="metadata"></video>
+                } @else {
+                  <img [src]="item.url" [alt]="item.file.name" />
+                }
+              </div>
+
+              <div class="preview-info">
+                <div class="file-name" [title]="item.file.name">
+                  {{ item.file.name }}
+                </div>
+                <div class="file-size">
+                  {{ formatBytes(item.file.size) }}
+                </div>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="remove-btn"
+              (click)="removeFile(i)"
+              [disabled]="disabled()"
+            >
+              Remove
+            </button>
+          </div>
+        }
+      </div>
+    </div>
+  } @else {
+    <div class="empty-state">
+      {{ resolvedEmptyStateText() }}
+    </div>
+  }
+</div>

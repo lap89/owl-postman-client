@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 360 320"
+     width="50px"
+     height="150px"
+     role="img"
+     aria-label="Owl with a letter">
+  <defs>
+    <linearGradient id="owlBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d7b890"/>
+      <stop offset="1" stop-color="#8a6b4c"/>
+    </linearGradient>
+
+    <linearGradient id="wing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9a7856"/>
+      <stop offset="1" stop-color="#6f543d"/>
+    </linearGradient>
+
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff7dd"/>
+      <stop offset="1" stop-color="#e7d3a4"/>
+    </linearGradient>
+
+    <radialGradient id="belly" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#f1dfc2" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#d7bc93" stop-opacity="0.6"/>
+    </radialGradient>
+
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+
+    <filter id="tinyShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Owl group -->
+  <g filter="url(#softShadow)" transform="translate(0 0)">
+    <!-- Shadow under owl -->
+    <ellipse cx="180" cy="292" rx="95" ry="18" fill="#000" opacity="0.18"/>
+
+    <!-- Tail -->
+    <path d="M220 246
+             C250 270,252 300,224 314
+             C205 292,198 270,220 246 Z"
+          fill="#6f543d" opacity="0.95"/>
+
+    <!-- Wings -->
+    <path d="M92 185
+             C58 206,58 252,98 282
+             C126 258,130 214,92 185 Z"
+          fill="url(#wing)"/>
+    <path d="M268 185
+             C302 206,302 252,262 282
+             C234 258,230 214,268 185 Z"
+          fill="url(#wing)"/>
+
+    <!-- Body -->
+    <ellipse cx="180" cy="200" rx="92" ry="112" fill="url(#owlBody)"/>
+
+    <!-- Belly -->
+    <path d="M128 214
+             C142 276,218 276,232 214
+             C220 168,140 168,128 214 Z"
+          fill="url(#belly)"/>
+
+    <!-- Head -->
+    <circle cx="180" cy="96" r="78" fill="url(#owlBody)"/>
+
+    <!-- Ear tufts -->
+    <path d="M128 26 C112 42,110 62,122 74 C134 58,136 42,128 26 Z" fill="#8a6b4c"/>
+    <path d="M232 26 C248 42,250 62,238 74 C226 58,224 42,232 26 Z" fill="#8a6b4c"/>
+
+    <!-- Face disks -->
+    <ellipse cx="150" cy="106" rx="40" ry="36" fill="#f2e3c9" opacity="0.95"/>
+    <ellipse cx="210" cy="106" rx="40" ry="36" fill="#f2e3c9" opacity="0.95"/>
+
+    <!-- Eyes -->
+    <circle cx="150" cy="106" r="18" fill="#1b1b1b"/>
+    <circle cx="210" cy="106" r="18" fill="#1b1b1b"/>
+    <circle cx="145" cy="100" r="5" fill="#fff" opacity="0.9"/>
+    <circle cx="205" cy="100" r="5" fill="#fff" opacity="0.9"/>
+
+    <!-- Beak -->
+    <path d="M173 126 L187 126 L180 146 Z" fill="#f0b24a"/>
+
+    <!-- Letter in beak -->
+    <g transform="translate(180 144) rotate(7)" filter="url(#tinyShadow)">
+      <rect x="-58" y="0" width="116" height="68" rx="10"
+            fill="url(#paper)" stroke="#cbb98a" stroke-width="2"/>
+      <path d="M-58 14 L0 48 L58 14" fill="none" stroke="#cbb98a" stroke-width="2"/>
+      <path d="M-58 0 L0 34 L58 0" fill="none" stroke="#d7c79b" stroke-width="2" opacity="0.6"/>
+      <circle cx="36" cy="50" r="7" fill="#b73b3b" opacity="0.9"/>
+    </g>
+
+    <!-- Feet -->
+    <path d="M150 272 C148 292,132 304,112 308 C124 286,136 276,150 272 Z" fill="#f0b24a"/>
+    <path d="M210 272 C212 292,228 304,248 308 C236 286,224 276,210 272 Z" fill="#f0b24a"/>
+  </g>
+</svg>

@@ -1,0 +1,69 @@
+<div class="image-url-uploader" [class.disabled]="disabled()">
+  <div class="uploader-header">
+    <input
+      class="url-input"
+      type="text"
+      [value]="draftUrl()"
+      [placeholder]="placeholder()"
+      [disabled]="disabled()"
+      (input)="onInput($event)"
+      (keydown.enter)="onEnter($event)"
+    />
+
+    <button
+      type="button"
+      class="add-btn"
+      [disabled]="disabled()"
+      (click)="addUrl()"
+    >
+      Add
+    </button>
+  </div>
+
+  @if (error()) {
+    <p class="error">{{ error() }}</p>
+  }
+
+  @if (items().length) {
+    <div class="preview-scroll">
+      <div class="preview-row">
+        @for (item of items(); track item.id; let i = $index) {
+          <div class="preview-card">
+            <div class="preview-image">
+              @if (!item.isBroken) {
+                <img
+                  [src]="item.url"
+                  [alt]="'Image ' + (i + 1)"
+                  (error)="onImageError(item.id)"
+                />
+              } @else {
+                <div class="broken-image">
+                  Image unavailable
+                </div>
+              }
+            </div>
+
+            <div class="preview-info">
+              <div class="image-url" [title]="item.url">
+                {{ item.url }}
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="remove-btn"
+              [disabled]="disabled()"
+              (click)="removeUrl(i)"
+            >
+              Remove
+            </button>
+          </div>
+        }
+      </div>
+    </div>
+  } @else {
+    <div class="empty-state">
+      No image links added yet
+    </div>
+  }
+</div>

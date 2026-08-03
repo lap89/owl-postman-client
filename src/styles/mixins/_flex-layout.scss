@@ -1,0 +1,10 @@
+@mixin flex($direction: column, $grow: 1, $shrink: 1, $basis: auto) {
+    display: flex;
+    flex-direction: $direction;
+    flex: $grow $shrink $basis;
+}
+
+@mixin flex-position($jc: center, $ai: center) {
+    justify-content: $jc;
+    align-items: $ai;
+}

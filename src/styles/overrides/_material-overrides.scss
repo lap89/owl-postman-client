@@ -1,0 +1,8 @@
+app-sign-in {
+    .mdc-text-field--filled:not(.mdc-text-field--disabled) {
+        background: none !important;
+    }
+    .mat-mdc-text-field-wrapper:hover .mat-mdc-form-field-focus-overlay {
+        opacity: 0;
+    }
+}

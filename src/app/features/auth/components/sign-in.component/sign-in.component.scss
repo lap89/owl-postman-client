@@ -1,0 +1,9 @@
+@use "mixins/flex-layout" as flex-layout;
+
+:host {
+    @include flex-layout.flex(column);
+    .prefix {
+        padding-right: 10px;
+    }
+    gap: 15px;
+}

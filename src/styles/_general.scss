@@ -1,0 +1,240 @@
+@use 'mixins/flex-layout' as flex-layout;
+@use 'mixins/color-schemes' as color-schemes;
+
+.link-color {
+    color: #12385d;
+}
+
+.w100 {
+    width: 100%;
+}
+.h100 {
+    height: 100%;
+}
+.fw700 {
+    font-weight: 700;
+}
+.cp {
+    cursor: pointer;
+}
+// padding
+.p0 {
+    padding: 0px;
+}
+.p6 {
+    padding: 6px;
+}
+.p8 {
+    padding: 8px;
+}
+.p20 {
+    padding: 20px;
+}
+
+.pl12 {
+    padding-left: 12px;
+}
+
+.pl25 {
+    padding-left: 25px;
+}
+
+.plr10 {
+    padding: 0 10px;
+}
+
+.plr8 {
+    padding: 0 8px;
+}
+
+.plr20 {
+    padding: 0 20px;
+}
+
+.plr32 {
+    padding: 0 32px;
+}
+
+// margin
+.m8 {
+    margin: 8px;
+}
+.ml6 {
+    margin-left: 6px;
+}
+.ml8 {
+    margin-left: 8px;
+}
+.ml12 {
+    margin-left: 12px;
+}
+.ml16 {
+    margin-left: 16px;
+}
+
+.ml25 {
+    margin-left: 25px;
+}
+
+.mb8 {
+    margin-bottom: 8px;
+}
+.mb12 {
+    margin-bottom: 12px;
+}
+.mb14 {
+    margin-bottom: 14px;
+}
+.mb16 {
+    margin-bottom: 16px;
+}
+.mb20 {
+    margin-bottom: 20px;
+}
+.mb22 {
+    margin-bottom: 22px;
+}
+.mb24 {
+    margin-bottom: 24px;
+}
+.mb26 {
+    margin-bottom: 26px;
+}
+.mb32 {
+    margin-bottom: 32px;
+}
+
+// font size
+.fs12 {
+    //   font-size: $font-size-xxs !important;
+}
+.fs13 {
+    font-size: 13px !important;
+}
+.fs14 {
+    //   font-size: $font-size-sm !important;
+}
+.fs16 {
+    //   font-size: $font-size-md !important;
+}
+.fs18 {
+    font-size: 18px !important;
+}
+.fs20 {
+    //   font-size: $font-size-lg !important;
+}
+.fs24 {
+    font-size: 24px !important;
+}
+.fs30 {
+    font-size: 30px !important;
+}
+.fs36 {
+    //   font-size: $font-size-xxxl !important;
+}
+
+.fs44 {
+    font-size: 44px !important;
+}
+
+// text
+
+.txt-align-center {
+    text-align: center;
+}
+
+.text-transform-uppercase {
+    text-transform: uppercase;
+}
+
+.space-letter-088 {
+    letter-spacing: 0.88px;
+}
+
+.space-letter-047 {
+    letter-spacing: 0.47px;
+}
+
+.space-letter-059 {
+    letter-spacing: 0.59px;
+}
+
+.space-letter-129 {
+    letter-spacing: 1.29px;
+}
+
+.line-height-44 {
+    line-height: 44px;
+}
+
+.line-height-42 {
+    line-height: 42px;
+}
+
+.line-height-24 {
+    line-height: 24px;
+}
+
+// letter-spacing: 0.47px;
+//     line-height: 24px;
+
+// layout
+
+.w100p {
+    width: 100%;
+}
+
+.mw50 {
+    max-width: 50%;
+}
+
+// gap
+.gap4 {
+    gap: 4px;
+}
+.gap5 {
+    gap: 5px;
+}
+.gap10 {
+    gap: 10px;
+}
+.gap16 {
+    gap: 16px;
+}
+.gap20 {
+    gap: 20px;
+}
+.gap24 {
+    gap: 24px;
+}
+.gap25 {
+    gap: 25px;
+}
+
+.gap35 {
+    gap: 35px;
+}
+
+// border-radius
+.br8 {
+    border-radius: 8px;
+}
+
+.br24 {
+    border-radius: 24px;
+}
+
+.p-content-20 {
+    padding: 20px;
+}
+
+.c-white {
+    color: #fff;
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-weight: 500;
+    line-height: 1.2;
+    font-size: 1.625rem;
+}

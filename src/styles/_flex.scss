@@ -1,0 +1,60 @@
+.flex {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+}
+.flex-row {
+    flex-direction: row !important;
+}
+.flex-row-reverse {
+    flex-direction: row-reverse !important;
+}
+.flex-column-reverse {
+    flex-direction: column-reverse !important;
+}
+.flex-wrap {
+    flex-wrap: wrap;
+}
+.flex-nosize {
+    flex: 0 0 auto !important;
+}
+.flex-centered {
+    justify-content: center;
+    align-items: center;
+}
+.flex-50p {
+    flex: 1 1 50%;
+}
+.aic {
+    align-items: center !important;
+}
+.aifs {
+    align-items: flex-start !important;
+}
+.aife {
+    align-items: flex-end !important;
+}
+.asfe {
+    align-self: flex-end !important;
+}
+.asc {
+    align-self: center !important;
+}
+.jcc {
+    justify-content: center !important;
+}
+.jcfe {
+    justify-content: flex-end;
+}
+.jcsb {
+    justify-content: space-between;
+}
+.jcsa {
+    justify-content: space-around;
+}
+.jcs {
+    justify-content: start;
+}
+.tac {
+    text-align: center;
+}

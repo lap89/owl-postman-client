@@ -1,0 +1,54 @@
+<div class="selector">
+    <div class="platforms">
+        @for (item of platforms; track item.id) {
+          <div
+            class="platform-card"
+            [class.platform-card--selected]="isSelected(item.id)"
+          >
+            <div class="platform-icon-wrap">
+              <img
+                class="platform-icon"
+                [src]="item.icon"
+                [alt]="item.label"
+                width="50"
+                height="50"
+              />
+            </div>
+
+            <div class="platform-meta">
+              <div class="platform-title">{{ item.label }}</div>
+
+              <mat-checkbox
+                [checked]="isSelected(item.id)"
+                (change)="onPlatformChange(item.id, $event.checked)"
+              >
+                Select
+              </mat-checkbox>
+            </div>
+          </div>
+        }
+      </div>
+
+    <!-- <mat-form-field appearance="outline" class="type-field">
+        <mat-label>Message type</mat-label>
+        <mat-select
+          [value]="messageType()"
+          (selectionChange)="onMessageTypeChange($event.value)"
+        >
+          @for (type of messageTypes; track type.value) {
+            <mat-option [value]="type.value">
+              {{ type.label }}
+            </mat-option>
+          }
+        </mat-select>
+      </mat-form-field>
+
+      <div class="result">
+        <div><strong>Selected:</strong> {{ selectedLabels() || 'none' }}</div>
+        <div><strong>Type:</strong> {{ selectedMessageTypeLabel() }}</div>
+      </div> -->
+
+    <!-- <mat-checkbox>
+        btn(only telegram)
+    </mat-checkbox> -->
+</div>

@@ -1,0 +1,5 @@
+@use "mixins/flex-layout" as flex-layout;
+
+:host {
+    @include flex-layout.flex();
+}
